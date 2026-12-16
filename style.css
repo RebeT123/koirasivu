@@ -1,0 +1,33 @@
+    body {
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 0 20px;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #ffe0ec;
+      background: #9b315f;
+    }
+
+    h1 {
+      color: #ffe0ec;
+    }
+
+    .kortti {
+      padding: 20px;
+      border-radius: 12px;
+      background: #7f244c;
+      box-shadow: 0 2px 8px #00000030;
+    }
+
+    .koirakuva {
+      display: block;
+      width: 250px;
+      max-width: 100%;
+      height: auto;
+      margin: 20px 0;
+      border-radius: 12px;
+    }
+
+    a {
+      color: #ffb6d2;
+    }
